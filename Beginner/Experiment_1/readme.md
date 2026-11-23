@@ -2,7 +2,7 @@
 
 Framework: CrewAI
 LLM Runtime: Ollama
-Model: Llama 3.2
+Model: tinyllama
 Python: 3.12
 
 ## Objective
