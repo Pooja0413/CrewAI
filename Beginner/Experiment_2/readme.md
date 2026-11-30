@@ -320,33 +320,8 @@ Expected Outcome:
 The agent explains data visualization,
 its types and practical applications.
 
-## 13. Screenshots
 
-### Project Structure
-
-![Project Structure](media/01_project_structure.png)
-
-### Agent Configuration
-
-![Agent Configuration](media/02_agent_configuration.png)
-
-### Python Tutor Output
-
-![Python Tutor](media/03_python_tutor_output.png)
-
-### Cybersecurity Assistant Output
-
-![Cybersecurity Assistant](media/04_cybersecurity_agent_output.png)
-
-### Data Analyst Output
-
-![Data Analyst](media/05_data_analyst_output.png)
-
-### Agent Comparison
-
-![Agent Comparison](media/06_agent_comparison.png)
-
-## 14. Learning Outcomes
+## 13. Learning Outcomes
 
 After completing this experiment, the following
 concepts are understood:
@@ -359,7 +334,7 @@ concepts are understood:
 6. Executing tasks using CrewAI.
 7. Understanding agent specialization.
 
-## 15. Key Takeaways
+## 14. Key Takeaways
 
 - CrewAI allows developers to create specialized AI agents.
 - Role, goal and backstory influence agent behaviour.
@@ -369,7 +344,7 @@ concepts are understood:
 - Tasks connect user requirements with agent execution.
 - A Crew can execute the selected agent's assigned task.
 
-## 16. References
+## 15. References
 
 1. CrewAI Official Documentation:
    https://docs.crewai.com/
@@ -392,52 +367,3 @@ concepts are understood:
 7. Ollama Model Library:
    https://ollama.com/library
 
----
-
-**Experiment Status:** Beginner Level
-
-**Framework:** CrewAI
-
-**Next Experiment:** Experiment 03 –
-Task Assignment and Execution
-```
-
----
-
-## 14. Final experiment folder structure
-
-<box border radius="lg" padding={3} gap={2}>
-  <row align="center" gap={2}>
-    <icon name="folder" color="#D6A44B" size="lg"/>
-    **Experiment_02_Custom_Agent/**
-  </row>
-  <box padding={{left:4}} gap={2}>
-    <row align="center" gap={2}><icon name="folder" color="secondary"/> .venv/</row>
-    <row align="center" gap={2}><icon name="file" color="secondary"/> .gitignore</row>
-    <row align="center" gap={2}><icon name="file-code" color="success"/> main.py</row>
-    <row align="center" gap={2}><icon name="file-text" color="secondary"/> requirements.txt</row>
-    <row align="center" gap={2}><icon name="book-open" color="success"/> README.md</row>
-    <row align="center" gap={2}><icon name="folder" color="secondary"/> media/</row>
-  </box>
-</box>
-
-## 15. Experiment 2 completion checklist
-
-{@body const tasks=["Created Experiment_02_Custom_Agent folder","Created Python 3.12 virtual environment","Installed CrewAI and LiteLLM","Verified Ollama and Llama 3.2","Created all three specialized agents","Executed Python Tutor successfully","Executed Cybersecurity Assistant successfully","Executed Data Analyst successfully","Captured all screenshots","Completed README.md"]}
-{@body const [checked,setChecked]=DIL.useState([])}
-<box border radius="lg" padding={3} gap={3}>
-  <row justify="between">
-    **Implementation progress**
-    <title color="success" size="xl">{checked.length}/{tasks.length}</title>
-  </row>
-  <box background="surface-tertiary" height="8px" radius="full" clip>
-    <box background="#16A34A" height="8px" radius="full" width={`${checked.length/tasks.length*100}%`}/>
-  </box>
-  {#each tasks as task,i}
-    <checkbox key={i} checked={checked.includes(i)} onChange={v=>setChecked(old=>v?[...old,i]:old.filter(x=>x!==i))}>{task}</checkbox>
-  {/each}
-</box>
-
-**Next:** Experiment 03 – Task Assignment and Execution.
-
-In Experiment 3, we will focus on how CrewAI tasks work, including task descriptions, expected outputs, agent assignment, task dependencies and sequential execution. This will prepare you for building multi-agent Crews in Experiment 4.
