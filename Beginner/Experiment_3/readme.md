@@ -23,7 +23,7 @@ about a topic provided by the user.
 - Python 3.12
 - CrewAI
 - Ollama
-- Llama 3.2
+- tinyllama
 - LiteLLM
 - Visual Studio Code
 

@@ -43,7 +43,7 @@ generates a response using the Llama 3.2 model.
 | Python 3.12 | Programming language |
 | CrewAI | AI agent framework |
 | Ollama | Local LLM runtime |
-| Llama 3.2 | Language model |
+| tinyllama | Language model |
 | LiteLLM | LLM provider integration |
 | VS Code | Development environment |
 
