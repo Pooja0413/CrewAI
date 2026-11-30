@@ -79,7 +79,7 @@ knowledge_agent = Agent(
 
 print("\n========================================")
 print("       CREWAI TOOL INTEGRATION")
-print("========================================")
+print("=========================================")
 
 print("\nKnowledge file:", KNOWLEDGE_FILE.name)
 
@@ -166,4 +166,4 @@ print(result.raw)
 
 print("\n========================================")
 print("       EXPERIMENT COMPLETED")
-print("========================================")
+print("==========================================")
