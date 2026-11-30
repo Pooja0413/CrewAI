@@ -1,0 +1,62 @@
+
+ARTIFICIAL INTELLIGENCE AGENTS - REFERENCE NOTES
+
+1. What is an AI Agent?
+
+An AI agent is a system that can observe information,
+make decisions and perform actions to achieve a specific goal.
+
+2. Main Components of an AI Agent
+
+- Goal: Defines what the agent needs to achieve.
+- Reasoning: Helps the agent decide what to do.
+- Tools: Allow the agent to perform specific actions.
+- Memory: Helps the agent retain or retrieve relevant information.
+- Planning: Helps the agent organize steps to complete a task.
+
+3. What is an LLM?
+
+A Large Language Model (LLM) is an AI model trained
+on large amounts of text data. It can understand and
+generate human-like language.
+
+4. What is a Tool?
+
+A tool is a function or capability that an AI agent
+can use to perform an action.
+
+Examples:
+- Calculator: Performs mathematical calculations.
+- File Reader: Reads information from files.
+- Web Search: Finds information from websites.
+- Database Tool: Retrieves information from databases.
+
+5. What is CrewAI?
+
+CrewAI is a Python framework for creating and
+orchestrating AI agents.
+
+It provides concepts such as:
+- Agents
+- Tasks
+- Crews
+- Processes
+- Tools
+
+6. What is Multi-Agent Collaboration?
+
+Multi-agent collaboration means multiple specialized
+agents work together to complete a common objective.
+
+For example:
+- Researcher collects information.
+- Analyst evaluates the information.
+- Writer prepares a final report.
+
+7. Benefits of AI Agents
+
+- Automating repetitive activities.
+- Performing specialized tasks.
+- Using external tools and resources.
+- Supporting multi-step workflows.
+- Improving productivity.
